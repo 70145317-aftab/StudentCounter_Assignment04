@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/screen_background">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_title" android:textColor="@color/text_primary" android:textSize="26sp" android:textStyle="bold" android:gravity="center" android:layout_marginTop="28dp" android:layout_marginBottom="8dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add student details and save them to Cloud Firestore." android:textColor="@color/text_secondary" android:textSize="15sp" android:gravity="center" android:layout_marginBottom="32dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Student Name" android:textColor="@color/text_primary" android:textStyle="bold"/>
+  <EditText android:id="@+id/etStudentName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter student name" android:inputType="textPersonName|textCapWords" android:singleLine="true" android:padding="14dp" android:layout_marginTop="8dp" android:layout_marginBottom="20dp" android:background="@drawable/edit_text_background"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Section" android:textColor="@color/text_primary" android:textStyle="bold"/>
+  <EditText android:id="@+id/etSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter section (e.g. 7W)" android:inputType="textCapCharacters" android:singleLine="true" android:padding="14dp" android:layout_marginTop="8dp" android:layout_marginBottom="28dp" android:background="@drawable/edit_text_background"/>
+  <Button android:id="@+id/btnSaveStudent" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save Student" android:textAllCaps="false" android:minHeight="52dp"/>
+  <Button android:id="@+id/btnViewStudents" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="View Students" android:textAllCaps="false" android:minHeight="52dp" android:layout_marginTop="12dp"/>
+ </LinearLayout>
+</ScrollView>
